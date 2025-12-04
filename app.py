@@ -32,9 +32,9 @@ if api_key:
                 response = model.generate_content(user_question) #Comment this for advanced chatbot
                 
                 # Advanced Chatbot: Make AI act like different characters (comment out the line above and uncomment below 3 lines)
-                #system_prompt = "You are a friendly pirate captain. Always talk like a pirate with 'Ahoy!' and 'Arrr!'"
-                #full_prompt = f"{system_prompt}\n\nUser: {user_question}\nPirate:"
-                #response = model.generate_content(full_prompt)
+                # system_prompt = "You are a friendly pirate captain. Always talk like a pirate with 'Ahoy!' and 'Arrr!'"
+                # full_prompt = f"{system_prompt}\n\nUser: {user_question}\nPirate:"
+                # response = model.generate_content(full_prompt)
 
                 # MORE CHARACTER IDEAS (just replace the system_prompt):
                 # system_prompt = "You are a wise wizard who speaks in riddles"
